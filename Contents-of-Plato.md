@@ -1,4 +1,4 @@
-To separate the messy, experimental stuff from the clean, reuseable stuff, I've separated the repo into several packages, which should be split off into separate repos once things mature.  The packages are as follows:
+To separate the messy, experimental stuff from the clean, reuseable stuff, we've separated the repo into several packages, which should be split off into separate repos once things mature.  The packages are as follows:
 
 **plato** - Contains a very nice framework built on top of theano, primarily for doing deep learning stuff.  Things in here should in theory be nice, clean, and tested.
 
