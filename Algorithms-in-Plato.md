@@ -15,7 +15,7 @@ Tutorial:  [plato.tools.rbm.demo_rbm_tutorial](/petered/plato/blob/master/plato/
 
 ### Deep Belief Networks
 Demo: [plato.tools.dbn.demo_stacked_dbn](/petered/plato/blob/master/plato/tools/dbn/demo_dbn.py)  
-Code: [plato.tools.dbn.gaussian_variational_autoencoder](/petered/plato/blob/master/plato/tools/va/gaussian_variational_autoencoder.py)
+Code: [plato.tools.dbn.stacked_dbn](//plato/blob/master/plato/tools/dbn/stacked_dbn.py)
 
 ### Variational Autoencoders
 Demo: [plato.tools.va.demo_gaussian_vae](/petered/plato/blob/master/plato/tools/va/gaussian_variational_autoencoder.py)  
