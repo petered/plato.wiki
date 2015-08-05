@@ -10,7 +10,7 @@ source setup.sh  # This installs a bunch of stuff, and may take some time.
 ```
 You should now be in the virtual environment (there should be a little `(venv)` on the left side in the terminal).  To see if everything worked, try running the RBM demo: 
 ```
-python plato/tools/va/demo_gaussian_variational_autoencoder.py 
+python plato/tools/va/demo_gaussian_vae.py 
 ```
 A window should pop up, visualizing an RBM as it learns on MNIST data.
 
