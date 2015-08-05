@@ -1,4 +1,4 @@
-This is a list of learning algorithms in Plato.  It should in theory grow over time.
+This is a list of learning algorithms in Plato.  It should grow over time.
 
 ### Regression
 Demo: [plato.tools.regressors.demo_mnist_regression](/petered/plato/blob/master/plato/tools/regressors/demo_mnist_regression.py)  
