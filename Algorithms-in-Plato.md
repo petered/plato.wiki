@@ -14,8 +14,8 @@ Code: [plato.tools.rbm.restricted_boltzmann_machine](/petered/plato/blob/master/
 Tutorial:  [plato.tools.rbm.demo_rbm_tutorial](/petered/plato/blob/master/plato/tools/rbm/demo_rbm_tutorial.py)  
 
 ### Deep Belief Networks
-Demo: [plato.tools.dbn.demo_stacked_dbn](/petered/plato/blob/master/plato/tools/dbn/demo_dbn.py)  
-Code: [plato.tools.dbn.stacked_dbn](/plato/blob/master/plato/tools/dbn/stacked_dbn.py)
+Demo: [plato.tools.dbn.demo_stacked_dbn](/petered/petered/plato/blob/master/plato/tools/dbn/demo_dbn.py)  
+Code: [plato.tools.dbn.stacked_dbn](/petered/plato/blob/master/plato/tools/dbn/stacked_dbn.py)
 
 ### Variational Autoencoders
 Demo: [plato.tools.va.demo_gaussian_vae](/petered/plato/blob/master/plato/tools/va/gaussian_variational_autoencoder.py)  
@@ -27,4 +27,4 @@ Code: [plato.tools.lstm.long_short_term_memory](/petered/plato/blob/master/plato
 
 ### Difference-Target Propagation
 Demo: [plato.tools.dtp.demo_difference_target_propagation](/petered/plato/blob/master/plato/tools/dtp/demo_difference_target_propagation.py)  
-Code: [plato.tools.dtp.difference_target_pro](/plato/blob/master/plato/tools/dtp/difference_target_prop.py) 
+Code: [plato.tools.dtp.difference_target_pro](/petered/plato/blob/master/plato/tools/dtp/difference_target_prop.py) 
