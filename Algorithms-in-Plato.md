@@ -27,4 +27,4 @@ Code: [plato.tools.lstm.long_short_term_memory](/petered/plato/blob/master/plato
 
 ### Difference-Target Propagation
 Demo: [plato.tools.dtp.demo_difference_target_propagation](/petered/plato/blob/master/plato/tools/dtp/demo_difference_target_propagation.py)  
-Code: [plato.tools.dtp.difference_target_pro](/petered/plato/blob/master/plato/tools/dtp/difference_target_prop.py) 
+Code: [plato.tools.dtp.difference_target_prop](/petered/plato/blob/master/plato/tools/dtp/difference_target_prop.py) 
