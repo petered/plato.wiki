@@ -2,7 +2,7 @@ This is a list of learning algorithms in Plato.  It should grow over time.
 
 ### Regression
 Demo: [plato.tools.regressors.demo_mnist_regression](/petered/plato/blob/master/plato/tools/regressors/demo_mnist_regression.py)  
-Code: [plato/tools/regressors/online_regressor](/petered/plato/blob/master/plato/tools/regressors/online_regressor.py)
+Code: [plato.tools.regressors.online_regressor](/petered/plato/blob/master/plato/tools/regressors/online_regressor.py)
 
 ### Multi-Layer Perceptrons
 Demo: [plato.tools.mlp.demo_mnist_mlp](/petered/plato/blob/master/plato/tools/mlp/demo_mnist_mlp.py)  
