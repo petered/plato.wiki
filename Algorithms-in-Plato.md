@@ -18,7 +18,7 @@ Demo: [plato.tools.dbn.demo_stacked_dbn](/petered/petered/plato/blob/master/plat
 Code: [plato.tools.dbn.stacked_dbn](/petered/plato/blob/master/plato/tools/dbn/stacked_dbn.py)
 
 ### Variational Autoencoders
-Demo: [plato.tools.va.demo_gaussian_vae](/petered/plato/blob/master/plato/tools/va/gaussian_variational_autoencoder.py)  
+Demo: [plato.tools.va.demo_gaussian_vae](/petered/plato/blob/master/plato/tools/va/demo_gaussian_vae.py)  
 Code: [plato.tools.va.gaussian_variational_autoencoder](/petered/plato/blob/master/plato/tools/va/gaussian_variational_autoencoder.py)
 
 ### Long-Short-Term Memory Networks
