@@ -14,7 +14,7 @@ Code: [plato.tools.rbm.restricted_boltzmann_machine](/petered/plato/blob/master/
 Tutorial:  [plato.tools.rbm.demo_rbm_tutorial](/petered/plato/blob/master/plato/tools/rbm/demo_rbm_tutorial.py)  
 
 ### Deep Belief Networks
-Demo: [plato.tools.dbn.demo_stacked_dbn](/petered/petered/plato/blob/master/plato/tools/dbn/demo_dbn.py)  
+Demo: [plato.tools.dbn.demo_stacked_dbn](/petered/plato/blob/master/plato/tools/dbn/demo_stacked_dbn.py)  
 Code: [plato.tools.dbn.stacked_dbn](/petered/plato/blob/master/plato/tools/dbn/stacked_dbn.py)
 
 ### Variational Autoencoders
