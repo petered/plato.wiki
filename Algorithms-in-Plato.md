@@ -6,7 +6,7 @@ Code: [plato.tools.regressors.online_regressor](/petered/plato/blob/master/plato
 
 ### Multi-Layer Perceptrons
 Demo: [plato.tools.mlp.demo_mnist_mlp](/petered/plato/blob/master/plato/tools/mlp/demo_mnist_mlp.py)  
-Code: [plato.tools.mlp.networks](/petered/plato/blob/master/plato/tools/mlp/mlp.py)
+Code: [plato.tools.mlp.mlp](/petered/plato/blob/master/plato/tools/mlp/mlp.py)
 
 ### Restricted Boltzmann Machines 
 Demo: [plato.tools.rbm.demo_rbm](/petered/plato/blob/master/plato/tools/rbm/demo_rbm.py)  
