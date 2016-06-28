@@ -4,7 +4,7 @@ To use Plato from within your project, use the following to install Plato and it
 pip install -e git+http://github.com/petered/plato.git#egg=plato 
 pip install -r venv/src/plato/requirements.txt
 ```
-To verify that everything works, try running the Variational Autoencoder demo: 
+**That's it.  You've installed Plato.**  To verify that everything works, try running the Variational Autoencoder demo: 
 ```
 python venv/src/plato/tools/va/demo_gaussian_vae.py 
 ```
