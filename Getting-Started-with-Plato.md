@@ -1,14 +1,10 @@
-To get started (Works on OSX, and maybe Linux):
+To use Plato from within your project, use the following to install Plato and its dependencies: (You probably want to do this in a virtualenv with the latest version of pip - run `virtualenv venv; source venv/bin/activate; pip install --upgrade pip;` to make one).
 
-1. Open a terminal.
-1. Make sure you have virtualenv (run `virtualenv` to check).  If you do not, run `sudo pip install virtualenv`
-1. Now, cd to whatever folder you store your projects in, and run the following commands in terminal:
 ```
-git clone https://github.com/petered/plato.git
-cd plato
-source setup.sh  # This installs a bunch of stuff, and may take some time.
+pip install -e git+http://github.com/petered/plato.git#egg=plato 
+pip install -r venv/src/plato/requirements.txt
 ```
-You should now be in the virtual environment (there should be a little `(venv)` on the left side in the terminal).  To see if everything worked, try running the Variational Autoencoder demo: 
+To see if everything worked, try running the Variational Autoencoder demo: 
 ```
 python plato/tools/va/demo_gaussian_vae.py 
 ```
