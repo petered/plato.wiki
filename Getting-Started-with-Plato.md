@@ -4,11 +4,16 @@ To use Plato from within your project, use the following to install Plato and it
 pip install -e git+http://github.com/petered/plato.git#egg=plato 
 pip install -r venv/src/plato/requirements.txt
 ```
-To see if everything worked, try running the Variational Autoencoder demo: 
+To verify that everything works, try running the Variational Autoencoder demo: 
 ```
 python plato/tools/va/demo_gaussian_vae.py 
 ```
-A window should pop up, visualizing an RBM as it learns on MNIST data.
+A window should pop up, visualizing an RBM as it learns on MNIST data.  For a more thorough test, go 
+```
+cd venv/src/plato
+py.test
+```
+All tests should pass in about 8 minutes.
 
 You can at this point either use the project from within an IDE (like PyCharm), or keep running things from terminal.  If you run from terminal, the next time you return to the project, you just need to get into the virtual environment again.  You can do that by running:
 ```
