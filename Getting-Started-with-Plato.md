@@ -6,7 +6,7 @@ pip install -r venv/src/plato/requirements.txt
 ```
 To verify that everything works, try running the Variational Autoencoder demo: 
 ```
-python plato/tools/va/demo_gaussian_vae.py 
+python venv/src/plato/tools/va/demo_gaussian_vae.py 
 ```
 A window should pop up, visualizing an RBM as it learns on MNIST data.  For a more thorough test, go 
 ```
