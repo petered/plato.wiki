@@ -8,7 +8,7 @@ To verify that everything works, try running the Variational Autoencoder demo:
 ```
 python venv/src/plato/tools/va/demo_gaussian_vae.py 
 ```
-A window should pop up, visualizing an RBM as it learns on MNIST data.  For a more thorough test, go 
+After some time spent on compilation, a window should pop up, visualizing samples from a Variational Autoencoder as it learns on MNIST data.  For a more thorough test, go 
 ```
 cd venv/src/plato
 py.test
